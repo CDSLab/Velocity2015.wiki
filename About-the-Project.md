@@ -10,7 +10,7 @@ This app is to demonstrate Real time production Log analysis for proactively fin
 * Finding anomaly in the system usage metrics
 
 #### Application architecture
-
+![Application architecture](https://cloud.githubusercontent.com/assets/12015008/7843337/d3b21580-045d-11e5-947e-6c8ebbcc79ca.png)
 
 #### Application Workflow
 
