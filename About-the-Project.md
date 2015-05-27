@@ -10,3 +10,7 @@ This app is to demonstrate Real time production Log analysis for proactively fin
 * Finding anomaly in the system usage metrics
 
 #### Application architecture
+
+
+#### Application Workflow
+
