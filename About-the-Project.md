@@ -13,5 +13,5 @@ This app is to demonstrate Real time production Log analysis for proactively fin
 ![Application architecture](https://cloud.githubusercontent.com/assets/12015008/7843337/d3b21580-045d-11e5-947e-6c8ebbcc79ca.png)
 #### Application Workflow
 ##### Producers:
-We are Cloud Data Services team and provide a suite of data and analytic services in IBM Bluemix. Developers use our services to quickly compose enterprise grade web and mobile apps. 
+We are Cloud Data Services team and provide a suite of data and analytic services such as dashDB, DataWorks, Cloudant, BigInsight and more in IBM Bluemix PaaS. Developers use our services to quickly compose enterprise grade web and mobile apps. In the flow above, producers represent some of our production servers pushing the logs and error events to Kafka via a log producer app in real time. We are using two topics called Logging and Activity in this case. We have used Node-red platform in Bluemix to create a programming workflow. 
 
