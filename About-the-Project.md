@@ -2,6 +2,7 @@
 **First things first: Lets set up your Bluemix accounts!**
 http://ace.ng.bluemix.net
 This will take care of your Sign Up and Log In into the Bluemix portal.
+
 **Get to know our App**
 This app is to demonstrate Real time production Log analysis for proactively finding problems in your cloud operations. Your web server logs and user's activity logs have critical information on system and user's behavior and must be used wisely to analyse and possibly predict failures such as:
 * User visits and activities
