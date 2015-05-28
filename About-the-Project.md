@@ -15,8 +15,12 @@ This app is to demonstrate Real time production Log analysis for proactively fin
 ##### Producers:
 We are Cloud Data Services team and provide a suite of data and analytic services such as dashDB, DataWorks, Cloudant, BigInsight and more in IBM Bluemix PaaS. Developers use our services to quickly compose enterprise grade web and mobile apps. In the flow above, producers represent some of our production servers pushing the logs and error events to Kafka via a log producer app in real time. We are using two topics called Logging and Activity in this case. We have used Node-red platform in Bluemix to create a programming workflow. 
 
-##### Producers API EndPoint: This is an app that provides API end point for producers to publish logs and events to Kafka. 
-##### Kafka Event Hub: This event hub is a hosted service. We have also created a Node for the Node-Red platform so developers can easily flow the event and consume them at the same time. The npm package for the node can be found here: https://www.npmjs.com/package/node-red-contrib-kafka-node
+##### Producers API EndPoint: 
+This is an app that provides API end point for producers to publish logs and events to Kafka. 
+##### Kafka Event Hub: 
+This event hub is a hosted service. We have also created a Node for the Node-Red platform so developers can easily flow the event and consume them at the same time. The npm package for the node can be found here: https://www.npmjs.com/package/node-red-contrib-kafka-node
 You can just add this dependency in the package.json of your node-red folder and you will be all set.
-##### Consumers: We have used dashDB to consume events and R statistical model to analyze and predict outcomes. dashDB is an analytic service used in Bluemix, it provides integrated R and R-studio environment for developers to perform In-app and In-database analytics. A dashDB node also exists in node-red environment so that you can easily consume data in the same application workflow.
-##### Alerts & Notifications: Finally outcome of the statistical analysis can be used as an alert using Twilio. The service is also available in node-red. 
+##### Consumers: 
+We have used dashDB to consume events and R statistical model to analyze and predict outcomes. dashDB is an analytic service used in Bluemix, it provides integrated R and R-studio environment for developers to perform In-app and In-database analytics. A dashDB node also exists in node-red environment so that you can easily consume data in the same application workflow.
+##### Alerts & Notifications: 
+Finally outcome of the statistical analysis can be used as an alert using Twilio. The service is also available in node-red. 
