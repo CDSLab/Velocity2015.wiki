@@ -24,5 +24,9 @@ This event hub is a hosted service. We have also created a Node for the Node-Red
 You can just add this dependency in the package.json of your node-red folder and you will be all set.
 ##### Consumers: 
 We have used dashDB to consume events and R statistical model to analyze and predict outcomes. dashDB is an analytic service used in Bluemix, it provides integrated R and R-studio environment for developers to perform In-app and In-database analytics. A dashDB node also exists in node-red environment so that you can easily consume data in the same application workflow.
+Here are the results of some of the statistical analysis in R:
+![Total # of visits per hour](https://cloud.githubusercontent.com/assets/12015008/7864798/1fc9cd9e-0519-11e5-8283-9b492c5a2413.png)
+![Potential Hack Attempts](https://cloud.githubusercontent.com/assets/12015008/7864801/2402fb24-0519-11e5-8302-af86119aca01.png)
+![Anomaly in Error Types](https://cloud.githubusercontent.com/assets/12015008/7864802/28254aea-0519-11e5-94f3-67220d5d2ae3.png)
 ##### Alerts & Notifications: 
 Finally outcome of the statistical analysis can be used as an alert using Twilio. The service is also available in node-red. 
